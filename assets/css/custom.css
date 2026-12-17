@@ -1,0 +1,126 @@
+
+
+*,
+*::before,
+*::after {
+     box-sizing: border-box;
+ }
+
+:root {
+     --brand: #1d00a0;
+     --brand-sec: #ebd80c;
+ }
+
+
+ /* Custom CSS */
+ body {
+     font-family: Arial, sans-serif;
+ }
+
+ .btn-brand {
+     background-color: var(--brand);
+     color: white;
+ }
+
+ .btn-brand:hover {
+     background-color: var(--brand-sec);
+     color: var(--brand);
+ }
+
+ .brand-text {
+     color: var(--brand);
+ }
+
+ .brand-text-secondary {
+     color: var(--brand-sec);
+ }
+
+ .brand-bg {
+     background-color: var(--brand) !important;
+     color: white;
+ }
+
+
+ .page-hero {
+     color: #fff;
+     background:
+         radial-gradient(ellipse at 82% 18%, rgba(235, 216, 12, 0.18), transparent 34%),
+         linear-gradient(135deg, #170078, var(--brand));
+ }
+
+ .contact-section {
+     background: #f7f7fb;
+ }
+
+ .contact-intro {
+     max-width: 32rem;
+ }
+
+ .contact-kicker {
+     color: var(--brand);
+     letter-spacing: 0.12em;
+ }
+
+ .contact-card {
+     border: 1px solid rgba(29, 0, 160, 0.08);
+     border-radius: 1rem;
+     box-shadow: 0 1rem 2.5rem rgba(23, 0, 120, 0.08);
+ }
+
+ .contact-card .form-label {
+     font-weight: 600;
+ }
+
+ .contact-card .form-control,
+ .contact-card .form-select {
+     min-height: 3rem;
+     border-color: #d7d4e5;
+ }
+
+ .contact-card textarea.form-control {
+     min-height: 9rem;
+     resize: vertical;
+ }
+
+ .contact-card .form-control:focus,
+ .contact-card .form-select:focus {
+     border-color: var(--brand);
+     box-shadow: 0 0 0 0.2rem rgba(29, 0, 160, 0.15);
+ }
+
+ .contact-note {
+     border-left: 3px solid var(--brand-sec);
+ }
+
+ .btn-brand:focus-visible {
+     outline: 3px solid var(--brand-sec);
+     outline-offset: 3px;
+ }
+
+ .review-card {
+     background: #fff;
+     border: 1px solid #eee;
+     border-radius: 16px;
+     padding: 25px;
+     margin: 10px;
+     text-align: center;
+ }
+
+ .stars {
+     color: #f5b301;
+     font-size: 22px;
+     margin-bottom: 15px;
+ }
+
+ .review-card p {
+     color: #555;
+     line-height: 1.7;
+ }
+
+ .review-card h4 {
+     margin-bottom: 5px;
+ }
+
+ .review-card small {
+     color: #888;
+ }
